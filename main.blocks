@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="t.whGco=XE87Gp`c4`_W" x="0" y="0"></block><block type="device_button_event" id="asjE=)6c+`}$CMwvfR3*" x="263" y="144"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="6P/+fAo])OY!qyo|(ENY"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_plot" id="Zmo@AW`bI)36@aRrPFo$"><value name="x"><shadow type="math_number_minmax" id="*piI^ZCAA-a$x!F(@17,"><mutation min="0" max="4" label="X" precision="1"></mutation><field name="SLIDER">4</field></shadow></value><value name="y"><shadow type="math_number_minmax" id="V0YPHm5$Pna4?)y!eKq/"><mutation min="0" max="4" label="Y" precision="1"></mutation><field name="SLIDER">2</field></shadow></value></block></next></block></statement></block><block type="device_gesture_event" id="5Es0Xe:bUv_}@=%:EHv}" x="19" y="227"><field name="NAME">Gesture.Shake</field></block><block type="device_forever" id="3x.uw+=KHNl2Or*y=zlO" x="-62" y="549"></block></xml>
